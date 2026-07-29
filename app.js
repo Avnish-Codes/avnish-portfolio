@@ -1,6 +1,7 @@
 /**
  * ═══════════════════════════════════════════════════════════════
- *  app.js — Avnish Mishra Portfolio
+ *  app.js — Avnish Mish
+ * a Portfolio
  *  Handles: Theme toggle, GitHub API, Intersection Observer,
  *           Magnetic button effect, Copy email, Live clock
  * ═══════════════════════════════════════════════════════════════
@@ -50,13 +51,19 @@ loadTheme();
 /* ─────────────────────────────────────────
    2. LUCIDE ICONS — render all icons
 ───────────────────────────────────────── */
-// Wait for DOM + Lucide to be ready
-window.addEventListener("DOMContentLoaded", () => {
-  if (window.lucide) {
-    lucide.createIcons();
-  }
 
-  // After icons are rendered, boot everything else
+function renderLucideIcons() {
+  if (
+    window.lucide &&
+    typeof window.lucide.createIcons === "function"
+  ) {
+    window.lucide.createIcons();
+  }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+  renderLucideIcons();
+
   initClock();
   initGitHub();
   initScrollReveal();
@@ -66,7 +73,7 @@ window.addEventListener("DOMContentLoaded", () => {
 });
 
 /* ─────────────────────────────────────────
-   3. LIVE CLOCK (IST)
+   3. LIVE CLOCK (IST)    
    Updates every second in the "Currently" card
 ───────────────────────────────────────── */
 function initClock() {
@@ -242,10 +249,10 @@ function initCopyEmail() {
       copyBtn.classList.add("copied");
       if (copyText) copyText.textContent = "Copied!";
       // Swap icon to check-circle (lucide)
-      if (copyIcon) {
-        copyIcon.setAttribute("data-lucide", "check");
-        lucide.createIcons();
-      }
+if (copyIcon) {
+  copyIcon.setAttribute("data-lucide", "check");
+  renderLucideIcons();
+}
 
       // ── Revert after 2 seconds ──
       setTimeout(() => {
@@ -253,7 +260,7 @@ function initCopyEmail() {
         if (copyText) copyText.textContent = "Copy";
         if (copyIcon) {
           copyIcon.setAttribute("data-lucide", "copy");
-          lucide.createIcons();
+          renderLucideIcons();
         }
       }, 2000);
     } catch (err) {

@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Avnish Mishra — BCA Student & Full-Stack Developer. Building logic-driven applications with Java, SQL & modern web technologies. Open to internships and placements in 2026."
+      content="Avnish Mishra — BCA 3rd Year Student & Web Developer. Building modern web applications with responsive UI, clean code & user-friendly experiences. Open to internships and placements in 2026."
     />
     <meta
       name="keywords"
-      content="Avnish Mishra, developer portfolio, BCA student, Java developer,  internship 2026"
+      content="Avnish Mishra, developer portfolio, BCA student, Web developer,  internship 2026"
     />
     <meta property="og:title" content="Avnish Mishra | Developer Portfolio" />
     <meta
       property="og:description"
-      content="BCA Student passionate about Java, SQL & building real-world products."
+      content="BCA 3rd Year student passionate about modern web development, Python & building real-world products."
     />
 
     <title>Avnish Mishra | Developer Portfolio</title>
@@ -70,6 +70,24 @@
 
     <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script>
+      // Fallback CDN for social/UI icons if the primary Lucide CDN is unavailable.
+      window.addEventListener("DOMContentLoaded", () => {
+        const renderIcons = () => {
+          if (window.lucide && typeof window.lucide.createIcons === "function") {
+            window.lucide.createIcons();
+            return true;
+          }
+          return false;
+        };
+        if (!renderIcons()) {
+          const fallback = document.createElement("script");
+          fallback.src = "https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js";
+          fallback.onload = renderIcons;
+          document.head.appendChild(fallback);
+        }
+      });
+    </script>
 
     <style>
       /* ─── Base Resets & Scrollbar Styling ─── */
@@ -370,8 +388,6 @@
           <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
           <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
         </button>
-
-
       </div>
     </nav>
 
@@ -430,10 +446,10 @@
               <p class="text-base dark:text-gray-300 leading-relaxed max-w-lg">
                 Building
                 <span class="text-cyber font-semibold"
-                  >logic-driven applications</span
+                  >modern web applications</span
                 >
-                that solve real problems —<br class="hidden sm:block" />
-                from back-end Java systems to full-stack web experiences.
+                that solve real-world problems —<br class="hidden sm:block" />
+                focused on responsive UI, clean code, and user-friendly experiences.
               </p>
 
               <!-- Social links row -->
@@ -538,7 +554,7 @@
                   data-lucide="graduation-cap"
                   class="w-4 h-4 text-volt flex-shrink-0"
                 ></i>
-                BCA — 2nd Year Student
+                BCA — 3rd Year Student
               </div>
               <div class="flex items-center gap-2 text-sm dark:text-gray-300">
                 <i
@@ -566,27 +582,21 @@
             <i data-lucide="user-circle" class="w-5 h-5 text-cyber"></i>
           </div>
           <p class="text-sm dark:text-gray-300 leading-relaxed">
-            I'm a
-            <span class="text-cyber font-semibold">BCA 2nd Year</span> student
-            with a deep passion for
-            <span class="text-cyber font-semibold"
-              >Java back-end development</span
-            >
-            and database design. I love translating complex ideas into clean,
-            efficient systems.
+            I'm a <span class="text-cyber font-semibold">BCA 3rd Year</span> student
+            with a passion for web development and modern technologies. I enjoy
+            building responsive websites, learning new frameworks, and solving
+            real-world problems through clean and efficient code.
           </p>
           <p class="text-sm dark:text-gray-300 leading-relaxed">
-            Currently mastering
-            <span class="font-semibold text-volt">Oracle SQL</span>,
-            object-oriented design patterns, and full-stack web development —
-            actively building projects to bridge the gap between theory and
-            industry.
+            Currently learning <span class="font-semibold text-volt">Python</span>,
+            improving my frontend and backend skills, and actively building projects
+            to become a full-stack web developer.
           </p>
           <div class="mt-auto flex flex-wrap gap-2">
-            <span class="tag-pill">Java</span>
-            <span class="tag-pill">SQL / Oracle</span>
+            <span class="tag-pill">Web Development</span>
+            <span class="tag-pill">Python</span>
+            <span class="tag-pill">JavaScript</span>
             <span class="tag-pill">Problem Solving</span>
-            <span class="tag-pill">OOP</span>
           </div>
         </div>
 
@@ -607,95 +617,47 @@
 
           <!-- Skill grid -->
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            <!-- Java -->
-            <div
-              class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default"
-            >
-              <div class="text-2xl">☕</div>
-              <div class="font-semibold text-sm dark:text-white">Java</div>
-              <div class="text-xs text-gray-500">OOP · Collections · JDBC</div>
-              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1">
-                <div class="h-1 rounded-full bg-cyber" style="width: 78%"></div>
-              </div>
-            </div>
-
-            <!-- Oracle SQL -->
-            <div
-              class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default"
-            >
-              <div class="text-2xl">🗄️</div>
-              <div class="font-semibold text-sm dark:text-white">
-                Oracle SQL
-              </div>
-              <div class="text-xs text-gray-500">
-                DDL · DML · Joins · Procedures
-              </div>
-              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1">
-                <div class="h-1 rounded-full bg-cyber" style="width: 72%"></div>
-              </div>
-            </div>
-
-            <!-- HTML & CSS -->
-            <div
-              class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default"
-            >
+            <div class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default">
               <div class="text-2xl">🎨</div>
-              <div class="font-semibold text-sm dark:text-white">
-                HTML / CSS
-              </div>
-              <div class="text-xs text-gray-500">Semantic · Flexbox · Grid</div>
-              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1">
-                <div class="h-1 rounded-full bg-volt" style="width: 85%"></div>
-              </div>
+              <div class="font-semibold text-sm dark:text-white">HTML / CSS</div>
+              <div class="text-xs text-gray-500">Semantic · Responsive UI · Flexbox · Grid</div>
+              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1"><div class="h-1 rounded-full bg-volt" style="width: 85%"></div></div>
             </div>
-
-            <!-- JavaScript -->
-            <div
-              class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default"
-            >
+            <div class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default">
               <div class="text-2xl">⚡</div>
-              <div class="font-semibold text-sm dark:text-white">
-                JavaScript
-              </div>
+              <div class="font-semibold text-sm dark:text-white">JavaScript</div>
               <div class="text-xs text-gray-500">ES6+ · DOM · Fetch API</div>
-              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1">
-                <div class="h-1 rounded-full bg-volt" style="width: 65%"></div>
-              </div>
+              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1"><div class="h-1 rounded-full bg-volt" style="width: 70%"></div></div>
             </div>
-
-            <!-- Git -->
-            <div
-              class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default"
-            >
+            <div class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default">
+              <div class="text-2xl">🐍</div>
+              <div class="font-semibold text-sm dark:text-white">Python</div>
+              <div class="text-xs text-gray-500">Basics · OOP · Learning Backend</div>
+              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1"><div class="h-1 rounded-full bg-cyber" style="width: 65%"></div></div>
+            </div>
+            <div class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default">
+              <div class="text-2xl">🗄️</div>
+              <div class="font-semibold text-sm dark:text-white">Oracle SQL</div>
+              <div class="text-xs text-gray-500">DDL · DML · Joins · Procedures</div>
+              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1"><div class="h-1 rounded-full bg-cyber" style="width: 72%"></div></div>
+            </div>
+            <div class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default">
+              <div class="text-2xl">☕</div>
+              <div class="font-semibold text-sm dark:text-white">Basic Java</div>
+              <div class="text-xs text-gray-500">OOP · Collections · Basics</div>
+              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1"><div class="h-1 rounded-full bg-cyber" style="width: 55%"></div></div>
+            </div>
+            <div class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default">
+              <div class="text-2xl">⚙️</div>
+              <div class="font-semibold text-sm dark:text-white">Basic C++</div>
+              <div class="text-xs text-gray-500">STL Basics · OOP · DSA</div>
+              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1"><div class="h-1 rounded-full bg-gray-500" style="width: 55%"></div></div>
+            </div>
+            <div class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default">
               <div class="text-2xl">🌿</div>
-              <div class="font-semibold text-sm dark:text-white">
-                Git & GitHub
-              </div>
-              <div class="text-xs text-gray-500">
-                Version Control · Open Source
-              </div>
-              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1">
-                <div class="h-1 rounded-full bg-cyber" style="width: 70%"></div>
-              </div>
-            </div>
-
-            <!-- C Language -->
-            <div
-              class="skill-card dark:bg-surface-3 bg-gray-50 rounded-2xl p-4 border dark:border-border-dark border-gray-200 flex flex-col gap-2 cursor-default"
-            >
-              <div class="text-2xl">🔧</div>
-              <div class="font-semibold text-sm dark:text-white">
-                C Language
-              </div>
-              <div class="text-xs text-gray-500">
-                Fundamentals · Pointers · DSA
-              </div>
-              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1">
-                <div
-                  class="h-1 rounded-full bg-gray-500"
-                  style="width: 60%"
-                ></div>
-              </div>
+              <div class="font-semibold text-sm dark:text-white">Git &amp; GitHub</div>
+              <div class="text-xs text-gray-500">Version Control · GitHub Workflow</div>
+              <div class="w-full bg-gray-700/30 rounded-full h-1 mt-1"><div class="h-1 rounded-full bg-cyber" style="width: 70%"></div></div>
             </div>
           </div>
         </div>
@@ -857,7 +819,7 @@
                 id="gh-bio"
                 class="text-xs text-gray-400 mt-1 max-w-[160px] leading-tight"
               >
-                BCA Student · Java &amp; SQL Developer
+                BCA 3rd Year · Web Developer
               </div>
             </div>
           </div>
@@ -918,64 +880,25 @@
           </div>
 
           <ul class="space-y-3 flex-1">
-            <!-- Item -->
             <li class="flex items-center gap-3">
-              <div
-                class="w-8 h-8 rounded-lg bg-cyber/10 border border-cyber/20 flex items-center justify-center flex-shrink-0"
-              >
-                <span class="text-base">🌐</span>
-              </div>
-              <div>
-                <div class="text-sm font-semibold dark:text-white">
-                  React.js
-                </div>
-                <div class="text-xs text-gray-500">Component architecture</div>
-              </div>
+              <div class="w-8 h-8 rounded-lg bg-cyber/10 border border-cyber/20 flex items-center justify-center flex-shrink-0"><span class="text-base">🐍</span></div>
+              <div><div class="text-sm font-semibold dark:text-white">Python Backend</div><div class="text-xs text-gray-500">APIs · Backend fundamentals</div></div>
             </li>
             <li class="flex items-center gap-3">
-              <div
-                class="w-8 h-8 rounded-lg bg-volt/10 border border-volt/20 flex items-center justify-center flex-shrink-0"
-              >
-                <span class="text-base">☁️</span>
-              </div>
-              <div>
-                <div class="text-sm font-semibold dark:text-white">
-                  Cloud / DevOps
-                </div>
-                <div class="text-xs text-gray-500">
-                  AWS Basics · Docker intro
-                </div>
-              </div>
+              <div class="w-8 h-8 rounded-lg bg-volt/10 border border-volt/20 flex items-center justify-center flex-shrink-0"><span class="text-base">🌐</span></div>
+              <div><div class="text-sm font-semibold dark:text-white">React.js</div><div class="text-xs text-gray-500">Components · Modern frontend</div></div>
             </li>
             <li class="flex items-center gap-3">
-              <div
-                class="w-8 h-8 rounded-lg bg-cyber/10 border border-cyber/20 flex items-center justify-center flex-shrink-0"
-              >
-                <span class="text-base">📐</span>
-              </div>
-              <div>
-                <div class="text-sm font-semibold dark:text-white">
-                  DSA in Java
-                </div>
-                <div class="text-xs text-gray-500">
-                  Competitive programming prep
-                </div>
-              </div>
+              <div class="w-8 h-8 rounded-lg bg-cyber/10 border border-cyber/20 flex items-center justify-center flex-shrink-0"><span class="text-base">🟢</span></div>
+              <div><div class="text-sm font-semibold dark:text-white">Node.js</div><div class="text-xs text-gray-500">Server-side JavaScript · APIs</div></div>
             </li>
             <li class="flex items-center gap-3">
-              <div
-                class="w-8 h-8 rounded-lg bg-volt/10 border border-volt/20 flex items-center justify-center flex-shrink-0"
-              >
-                <span class="text-base">🐍</span>
-              </div>
-              <div>
-                <div class="text-sm font-semibold dark:text-white">
-                  Python
-                </div>
-                <div class="text-xs text-gray-500">
-                  Scripting · Backend
-                </div>
-              </div>
+              <div class="w-8 h-8 rounded-lg bg-volt/10 border border-volt/20 flex items-center justify-center flex-shrink-0"><span class="text-base">📐</span></div>
+              <div><div class="text-sm font-semibold dark:text-white">DSA</div><div class="text-xs text-gray-500">Problem solving · Core concepts</div></div>
+            </li>
+            <li class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-lg bg-cyber/10 border border-cyber/20 flex items-center justify-center flex-shrink-0"><span class="text-base">☁️</span></div>
+              <div><div class="text-sm font-semibold dark:text-white">Cloud / DevOps</div><div class="text-xs text-gray-500">AWS basics · Docker intro</div></div>
             </li>
           </ul>
         </div>
@@ -1035,7 +958,7 @@
               >
                 <img
                   src="gdgdarklogo3.png"
-                  alt="GDG Logo"  
+                  alt="GDG Logo"
                   class="w-full h-full object-contain"
                   onerror="this.src = 'gdg logo.png'"
                 />
